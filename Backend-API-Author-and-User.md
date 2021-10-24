@@ -1,10 +1,10 @@
 # Author
 
 ## Table of Content
-- [Sign up a new Author/User `/signup/ POST`](#sign-up-a-new-author-user---signup--post-)
-- [View all authors' profile `/authors/ GET`](#view-all-authors--profile---authors--get-)
-- [Retrieve an Author's profile `/author/{AUTHOR_ID}/ GET`](#retrieve-an-author-s-profile---author--author-id---get-)
-- [Update an Author's profile `/author/{AUTHOR_ID}/ POST`](#update-an-author-s-profile---author--author-id---post-)
+- [Sign up a new Author/User `/signup/ POST`](#sign-up-a-new-author-user-signup--post-)
+- [View all authors' profile `/authors/ GET`](#view-all-authors--profile-authors--get-)
+- [Retrieve an Author's profile `/author/{AUTHOR_ID}/ GET`](#retrieve-an-author-s-profile-author--author-id---get-)
+- [Update an Author's profile `/author/{AUTHOR_ID}/ POST`](#update-an-author-s-profile-author--author-id---post-)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
