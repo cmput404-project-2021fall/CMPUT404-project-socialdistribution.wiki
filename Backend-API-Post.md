@@ -125,3 +125,67 @@ Response format:
 }
 ```
 
+## Deleting a post `/author/{AUTHOR_ID}/posts/{POST_ID} DELETE`
+
+Request format: Not needed
+
+Response format: 
+```
+200 OK
+{
+    "detail": "post id 2c1c6608-afdd-4633-a021-a0a58c20727e successfully removed"
+}
+```
+
+## Creating a post with a given post ID `/author/{AUTHOR_ID}/posts/{POST_ID} PUT`
+
+Request format: 
+```
+{
+    "type": "post",
+    "title": "Fifth post",
+    "description": "This is the fifth post",
+    "content_type": "text/plain",
+    "content": "This is the fifth post content",
+    "author": {
+        "type": "author",
+        "id": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97",
+        "host": "http://127.0.0.1:8000/",
+        "displayName": "Main Tester",
+        "url": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97",
+        "github": "https://www.google.com/maintester",
+        "profile_image": ""
+    },
+    "visibility": "PUBLIC",
+    "unlisted": false
+}
+```
+
+Response format:
+```
+200 OK
+{
+    "type": "post",
+    "id": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79",
+    "url": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79",
+    "title": "Fifth post",
+    "source": "",
+    "origin": "",
+    "description": "This is the fifth post",
+    "content_type": "text/plain",
+    "content": "This is the fifth post content",
+    "author": {
+        "type": "author",
+        "id": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97",
+        "host": "http://127.0.0.1:8000/",
+        "displayName": "Main Tester",
+        "url": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97",
+        "github": "https://www.google.com/maintester",
+        "profile_image": ""
+    },
+    "comments": [],
+    "published": "2021-10-28T01:40:55.102170Z",
+    "visibility": "PUBLIC",
+    "unlisted": false
+}
+```
