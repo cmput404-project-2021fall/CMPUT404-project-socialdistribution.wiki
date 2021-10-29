@@ -28,6 +28,7 @@
 ![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/commentTab.png)
 
 - If post's content type is selected to me CommonMark, it will be rendered as CommonMark.
+- (Example post had extra /n in the content, but it is rendered correctly.)
 
 ![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/commonMarkPost.png)
 
