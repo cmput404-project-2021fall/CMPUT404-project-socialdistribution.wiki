@@ -62,8 +62,8 @@
 - Design may get updated. 
 - This page shows followers and will have different button options depending on we follow them back or not.
 
+![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/followerPage.png)
+
 ## Search Post
 - Design may get updated
 - Search posts by title and display all matches on the homepage.
-
-![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/followerPage.png)
