@@ -21,7 +21,7 @@
 - If the post is written by user that is currently logged in, they can access the collapsed arrow that shows option to edit or delete the post.
 - If user is logged in, they have access to "Make Post" button as well as "Logout" button instead of "Login" button.
 
-![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/homePage.png)
+![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/homePageNew.png)
 
 - Opening up comment section shows list of comments (if there is any) and a form to submit comments with; Commenting not functional atm.
 
