@@ -7,6 +7,17 @@ Welcome to the CMPUT404-project-socialdistribution wiki!
 
 ## API 
 
+### Required Headers for API requests
+
+All HTTP requests **MUST** have these headers
+
+```json
+"Authorization" : "Token <user token>"
+"Content-type": "application/json"
+```
+
+We are using DRF Token Authentication for authorizations and permissions so include the `Authorization` header with the user token that was generated from the login view. The Author/User must be successfully login to the site to generate the token. The token is destroyed when the Author/User logout.
+
 All REST API calls to the server must be prefixed with `/api` in the url. Below is all the links to the different APIs.
 
 [Backend API Author and User](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/wiki/Backend-API-Author-and-User)

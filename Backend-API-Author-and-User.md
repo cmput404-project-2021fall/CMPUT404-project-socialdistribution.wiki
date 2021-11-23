@@ -1,28 +1,29 @@
 # Author
 
 ## Table of Content
+
 - [Sign up a new Author/User `/signup/ POST`](#sign-up-a-new-authoruser-signup-post)
 - [View all authors' profile `/authors/ GET`](#view-all-authors-profile-authors-get)
 - [Retrieve an Author's profile `/author/{AUTHOR_ID}/ GET`](#retrieve-an-authors-profile-authorauthor_id-get)
 - [Update an Author's profile `/author/{AUTHOR_ID}/ POST`](#update-an-authors-profile-authorauthor_id-post)
 
-
 ## Sign up a new Author/User `/signup/ POST`
 
 Request format:
-```
+
+```json
 {
-    "username":"user2",
-    "email": "user2@email.com",
-    "display_name": "display name"
-    "github url": "http://www.github.com/user2"
-    "password1": "password",
-    "password2": "password"
+    "username":"user2", # Required
+    "display_name": "display name" # Required
+    "github url": "http://www.github.com/user2" # Optional
+    "password1": "password", # Required
+    "password2": "password" # Required
 }
 ```
 
 Response format:
-```
+
+```json
 201 Created
 {
     "detail": "Signup Successful: Please wait for admin approval.",
@@ -37,7 +38,8 @@ A 400 Bad Request is returned if the form is invalid.
 Request format: Body is not required
 
 Response format:
-```
+
+```json
 200 OK
 {
     "type": "authors",
@@ -70,11 +72,12 @@ If there are no author an empty `items` is returned
 
 Request format: Not needed
 
-Response format: 
-```
+Response format:
+
+```json
 200 OK
 {
-    "type": "author",
+    "type": "author", 
     "id": "http://127.0.0.1:8000/author/dfc0382a-598a-455a-803b-6318585fbfee/",
     "host": "http://127.0.0.1:8000/",
     "displayName": "User 1",
@@ -86,19 +89,23 @@ Response format:
 
 ## Update an Author's profile `/author/{AUTHOR_ID}/ POST`
 
-* Must be authenticated 
+### Must be authenticated
 
 Request format:
-```
+
+```json
 {
-    "displayName": "New User 1",
-    "github": "http://www.github.com/newUser1",
-    "profileImage": "http://www.github.com/newUser1/profile_image.png"
+    "displayName": "New User 1", # Optional
+    "github": "http://www.github.com/newUser1", # Optional
+    "profileImage": "http://www.github.com/newUser1/profile_image.png" # Optional
 }
 ```
 
+All the fields are optional and do not need to be specified in the request, if a field is missing then the corresponding field in the model is not updated.
+
 Response format:
-```
+
+```json
 200 OK
 {
     "type": "author",
@@ -111,8 +118,6 @@ Response format:
 }
 ```
 
+The response will be the newly updated field
+
 A 400 Bad Request is returned if the form is invalid.
-
-
-
-
