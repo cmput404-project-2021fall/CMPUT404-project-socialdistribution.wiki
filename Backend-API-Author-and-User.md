@@ -2,11 +2,19 @@
 
 ## Table of Content
 
-* [Sign up a new Author/User `/signup/ POST`](#sign-up-a-new-authoruser-signup-post)
-* [View all authors' profile `/authors/ GET`](#view-all-authors-profile-authors-get)
-* [Retrieve an Author's profile `/author/{AUTHOR_ID}/ GET`](#retrieve-an-authors-profile-authorauthor_id-get)
-* [Update an Author's profile `/author/{AUTHOR_ID}/ POST`](#update-an-authors-profile-authorauthor_id-post)
-
+- [Author](#author)
+  - [Table of Content](#table-of-content)
+  - [Sign up a new Author/User `/signup/ POST`](#sign-up-a-new-authoruser-signup-post)
+    - [Formats](#formats)
+  - [View all authors' profile `/authors/ GET`](#view-all-authors-profile-authors-get)
+    - [Query parameters (Pagination)](#query-parameters-pagination)
+    - [Formats](#formats-1)
+  - [Retrieve an Author's profile `/author/{AUTHOR_ID}/ GET`](#retrieve-an-authors-profile-authorauthor_id-get)
+    - [Formats](#formats-2)
+  - [Update an Author's profile `/author/{AUTHOR_ID}/ POST`](#update-an-authors-profile-authorauthor_id-post)
+    - [Must be authenticated](#must-be-authenticated)
+    - [Formats](#formats-3)
+  
 ## Sign up a new Author/User `/signup/ POST`
 
 ### Formats
@@ -16,7 +24,7 @@ Request format:
 ```json
 {
     "username":"user2", # Required
-    "display_name": "display name" # Required
+    "displayName": "display name" # Required
     "github url": "http://www.github.com/user2" # Optional
     "password1": "password", # Required
     "password2": "password" # Required
@@ -37,10 +45,10 @@ A 400 Bad Request is returned if the form is invalid.
 
 ## View all authors' profile `/authors/ GET`
 
-### Query parameters
+### Query parameters (Pagination)
 
-* `page` What page of the author list you want to retrieve, if not specified the default is 1. 
-* `size` How many author object per page, if not specified the default is 5.
+- `page` What page of the author list you want to retrieve, if not specified the default is 1.
+- `size` How many author object per page, if not specified the default is 5.
 
 ### Formats
 

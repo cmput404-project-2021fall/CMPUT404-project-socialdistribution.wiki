@@ -1,11 +1,16 @@
 Welcome to the CMPUT404-project-socialdistribution wiki!
 
+## Table of Content
+- [Table of Content](#table-of-content)
+- [Frontend UI and Functionality](#frontend-ui-and-functionality)
+- [API](#api)
+  - [Required Headers for API requests](#required-headers-for-api-requests)
 
 ## Frontend UI and Functionality
 
 [Frontend UI and Functionality](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/wiki/Frontend-UI-and-Functionality)
 
-## API 
+## API
 
 ### Required Headers for API requests
 
@@ -13,6 +18,14 @@ All HTTP requests **MUST** have these headers
 
 ```json
 "Authorization" : "Token <user token>"
+"Content-type": "application/json"
+```
+
+For node to node communications foreign servers must use basic auth the token provided by the server admin to gain access to the server.
+They **must** provide these HTTP request headers below:
+
+```json
+"Authorization" : "Basic <server token>"
 "Content-type": "application/json"
 ```
 
