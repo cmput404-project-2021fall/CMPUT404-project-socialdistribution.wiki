@@ -38,3 +38,7 @@ All REST API calls to the server must be prefixed with `/api` in the url. Below 
 [Backend API Follower](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/wiki/Backend-API-Follower)
 
 [Backend API Post](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/wiki/Backend-API-Post)
+
+[Backend API Comments](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/wiki/Backend-API-Comments)
+
+[Backend API Likes Liked Inbox](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/wiki/Backend-API-Likes-Liked-Inbox)
