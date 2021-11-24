@@ -9,7 +9,7 @@
     - [Formats](#formats)
   - [Adding a comment to a post `/author/{AUTHOR_ID}/posts/{POST_ID}/comments POST`](#adding-a-comment-to-a-post-authorauthor_idpostspost_idcomments-post)
     - [Formats](#formats-1)
-      - [Optional fields](#optional-fields)
+      - [Optional* fields](#optional-fields)
   
 ## Getting the list of comments on a post `/author/{AUTHOR_ID}/posts/{POST_ID}/comments GET`
 
@@ -76,7 +76,7 @@ Request format:
     "id": "http://127.0.0.1:8000/author/b53c3963-09ed-4fa6-a010-9ef246ff90e4/posts/15de0961-7aa3-4595-b3c7-e2b3f227132f/comments/a8a208b8-7867-4cda-85e5-96d0e4605185" # Optional*
 }
 ```
-#### Optional fields
+#### Optional* fields
 
 - `contentType`: If not defined then it is assumes `text/plain`
 - `id`: If not defined then it will generate a new id and assume that a new post is being added to the post
