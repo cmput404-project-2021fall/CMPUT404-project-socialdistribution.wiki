@@ -21,7 +21,7 @@ All HTTP requests **MUST** have these headers
 "Content-type": "application/json"
 ```
 
-For node to node communications foreign servers must use basic auth the token provided by the server admin to gain access to the server.
+For node to node communications, foreign servers must use basic auth the token provided by the server admin to gain access to the server.
 They **must** provide these HTTP request headers below:
 
 ```json
