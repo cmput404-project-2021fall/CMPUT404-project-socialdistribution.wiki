@@ -4,20 +4,25 @@
 
 ## Get recent posts of the author `/author/{AUTHOR_ID}/posts/ GET`
 
+
+
+### Formats
+
 Request format: Not needed
 
 Response format: 
-```
+
+```json
 200 OK
 {
     "items": [
         {
             "type": "post",
-            "id": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
-            "url": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+            "id": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+            "url": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
             "title": "First post",
-            "source": "",
-            "origin": "",
+            "source": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+            "origin": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
             "description": "This is the first post",
             "content_type": "text/plain",
             "content": "This is the first post content",
@@ -30,7 +35,7 @@ Response format:
                 "github": "https://www.google.com/maintester",
                 "profile_image": ""
             },
-            "comments": [],
+            "comments": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments",
             "published": "2021-10-27T18:17:44.874207Z",
             "visibility": "PUBLIC",
             "unlisted": false
@@ -41,8 +46,11 @@ Response format:
 
 ## Create a new post `/author/{AUTHOR_ID}/posts/ POST`
 
+### Formats
+
 Request format:
-```
+
+```json
 {
     "type": "post",
     "title": "First post",
@@ -64,7 +72,8 @@ Request format:
 ```
 
 Response format:
-```
+
+```json
 200 OK
 {
     "type": "post",
@@ -96,8 +105,9 @@ Response format:
 
 Request format: Not needed
 
-Response format: 
-```
+Response format:
+
+```json
 200 OK
 {
     "type": "post",
@@ -129,8 +139,9 @@ Response format:
 
 Request format: Not needed
 
-Response format: 
-```
+Response format:
+
+```json
 200 OK
 {
     "detail": "post id 2c1c6608-afdd-4633-a021-a0a58c20727e successfully removed"
@@ -139,8 +150,9 @@ Response format:
 
 ## Creating a post with a given post ID `/author/{AUTHOR_ID}/posts/{POST_ID} PUT`
 
-Request format: 
-```
+Request format:
+
+```json
 {
     "type": "post",
     "title": "Fifth post",
@@ -162,7 +174,8 @@ Request format:
 ```
 
 Response format:
-```
+
+```json
 200 OK
 {
     "type": "post",

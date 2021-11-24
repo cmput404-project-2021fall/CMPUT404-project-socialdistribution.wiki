@@ -2,12 +2,14 @@
 
 ## Table of Content
 
-- [Sign up a new Author/User `/signup/ POST`](#sign-up-a-new-authoruser-signup-post)
-- [View all authors' profile `/authors/ GET`](#view-all-authors-profile-authors-get)
-- [Retrieve an Author's profile `/author/{AUTHOR_ID}/ GET`](#retrieve-an-authors-profile-authorauthor_id-get)
-- [Update an Author's profile `/author/{AUTHOR_ID}/ POST`](#update-an-authors-profile-authorauthor_id-post)
+* [Sign up a new Author/User `/signup/ POST`](#sign-up-a-new-authoruser-signup-post)
+* [View all authors' profile `/authors/ GET`](#view-all-authors-profile-authors-get)
+* [Retrieve an Author's profile `/author/{AUTHOR_ID}/ GET`](#retrieve-an-authors-profile-authorauthor_id-get)
+* [Update an Author's profile `/author/{AUTHOR_ID}/ POST`](#update-an-authors-profile-authorauthor_id-post)
 
 ## Sign up a new Author/User `/signup/ POST`
+
+### Formats
 
 Request format:
 
@@ -27,13 +29,20 @@ Response format:
 201 Created
 {
     "detail": "Signup Successful: Please wait for admin approval.",
-    "author_id": "dfc0382a-598a-455a-803b-6318585fbfee"
+    "author_id": "dfc0382a-598a-455a-803b-6318585fbfee",
 }
 ```
 
 A 400 Bad Request is returned if the form is invalid.
 
 ## View all authors' profile `/authors/ GET`
+
+### Query parameters
+
+* `page` What page of the author list you want to retrieve, if not specified the default is 1. 
+* `size` How many author object per page, if not specified the default is 5.
+
+### Formats
 
 Request format: Body is not required
 
@@ -66,9 +75,13 @@ Response format:
 }
 ```
 
+The list of authors return are in alphabetical order (assuming if the name starts with a capital).
+
 If there are no author an empty `items` is returned
 
 ## Retrieve an Author's profile `/author/{AUTHOR_ID}/ GET`
+
+### Formats
 
 Request format: Not needed
 
@@ -90,6 +103,10 @@ Response format:
 ## Update an Author's profile `/author/{AUTHOR_ID}/ POST`
 
 ### Must be authenticated
+
+Must provide User token generated from login in the `Authorization` header  
+
+### Formats
 
 Request format:
 
