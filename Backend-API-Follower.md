@@ -1,8 +1,8 @@
-# Author
+# Followers
 
 ## Table of Content
 
-- [Author](#author)
+- [Followers](#followers)
   - [Table of Content](#table-of-content)
   - [Getting the list of the author's followers `/author/{AUTHOR_ID}/followers GET`](#getting-the-list-of-the-authors-followers-authorauthor_idfollowers-get)
     - [Formats](#formats)
