@@ -55,8 +55,34 @@ Response format:
                 "github": "https://www.google.com/maintester",
                 "profileImage": ""
             },
-            "categories": ["web","internet"],
-            "comments": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments",
+            "categories": [
+                "web",
+                "internet"
+            ],
+            "comments": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments",
+            "commentsSrc":{
+                "type": "comments",
+                "post": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+                "id": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments",
+                "comments": [
+                    {
+                        "type":"comment",
+                        "author":{
+                            "type":"author",
+                            "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+                            "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+                            "host":"http://127.0.0.1:5454/",
+                            "displayName":"Greg Johnson",
+                            "github": "http://github.com/gjohnson",
+                            "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
+                        },
+                        "comment":"Sick Olde English",
+                        "contentType":"text/markdown",
+                        "published":"2015-03-09T13:07:04+00:00",
+                        "id":"http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments/f6255bb01c648fe967714d52a89e8e9c",
+                    }
+                ]
+            },       
             "published": "2021-10-27T18:17:44.874207Z",
             "visibility": "PUBLIC",
             "unlisted": false
@@ -103,11 +129,11 @@ Response format:
 200 OK
 {
     "type": "post",
-    "id": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
-    "url": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+    "id": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+    "url": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
     "title": "First post",
-    "source": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
-    "origin": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+    "source": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+    "origin": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
     "description": "This is the first post",
     "contentType": "text/plain",
     "content": "This is the first post content",
@@ -120,7 +146,7 @@ Response format:
         "github": "https://www.google.com/maintester",
         "profileImage": ""
     },
-    "comments": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments",
+    "comments": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments",
     "published": "2021-10-27T18:17:44.874207Z",
     "visibility": "PUBLIC",
     "unlisted": false
@@ -139,11 +165,11 @@ Response format:
 200 OK
 {
     "type": "post",
-    "id": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
-    "url": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+    "id": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+    "url": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
     "title": "First post",
-    "source": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
-    "origin": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+    "source": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+    "origin": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
     "description": "This is the first post",
     "contentType": "text/plain",
     "content": "This is the first post content",
@@ -159,7 +185,30 @@ Response format:
     "categories": [
         "test"
     ],
-    "comments": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments",
+    "comments": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments",
+    "commentsSrc":{
+        "type": "comments",
+        "post": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7",
+        "id": "http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments",
+        "comments": [
+            {
+                "type":"comment",
+                "author":{
+                    "type":"author",
+                    "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+                    "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+                    "host":"http://127.0.0.1:5454/",
+                    "displayName":"Greg Johnson",
+                    "github": "http://github.com/gjohnson",
+                    "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
+                },
+                "comment":"Sick Olde English",
+                "contentType":"text/markdown",
+                "published":"2015-03-09T13:07:04+00:00",
+                "id":"http://127.0.0.1:8000/author/01a6cfde-f3d6-40d5-9d08-eaefc1a92da8/posts/2b65278e-6489-47e6-8bd6-bb1161f670a7/comments/f6255bb01c648fe967714d52a89e8e9c",
+            }
+        ]
+    },  
     "published": "2021-10-27T18:17:44.874207Z",
     "visibility": "PUBLIC",
     "unlisted": false
@@ -225,8 +274,8 @@ Response format:
 200 OK
 {
     "type": "post",
-    "id": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79",
-    "url": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79",
+    "id": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97/posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79",
+    "url": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97/posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79",
     "title": "Fifth post",
     "source": "",
     "origin": "",
@@ -245,7 +294,13 @@ Response format:
     "categories": [
         "test"
     ],
-    "comments": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79/comments",
+    "comments": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97/posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79/comments",
+    "commentsSrc":{
+        "type": "comments",
+        "post": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97/posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79",
+        "id": "http://127.0.0.1:8000/author/136d7853-9000-4e99-ae2a-ed1fa2959e97/posts/81fd4a3b-0d9d-4f80-9146-f9b76d41fd79/comments",
+        "comments": []
+    },
     "published": "2021-10-28T01:40:55.102170Z",
     "visibility": "PUBLIC",
     "unlisted": false
