@@ -51,6 +51,11 @@
 
 ![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/privatePost.png)
 
+## Github Activity
+- Pull in my github activity to my “stream”
+
+![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/githubActivity.png)
+
 # UIs Only
 
 ## Notifications
