@@ -36,8 +36,10 @@
 - Currently, users can edit their displayname and github url; profile image editing not functional atm.
 - Profile url includes author id so that other authors' profiles are visible and different buttons become available according to current user's relationship with the profile's author.
 
-![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/profilePage.png)
+![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/profile_page.png)
 ![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/editProfilePage.png)
+
+- View other user's profile
 ![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/view_ones_profile.png)
 
 ## Post Form Page
@@ -54,7 +56,7 @@
 - If user wants to make an image post, selecting image type and upload an image with type .png or .jpeg.
 
 ![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/image_post.png)
-
+![alt text](https://github.com/cmput404-project-2021fall/CMPUT404-project-socialdistribution/blob/dev/doc/post_image_done.png)
 
 ## Github Activity
 - Pull in my github activity to my “stream”
